@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Profile</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="gate" hidden>
+  <form id="loginForm" class="gatebox">
+    <div class="logo" data-icon="user"></div>
+    <h1>Persona</h1>
+    <p class="mu">Your space. Your story. Your identity.</p>
+    <input name="email" type="email" placeholder="Email" autocomplete="username" required>
+    <input name="password" type="password" placeholder="Password" autocomplete="current-password" required>
+    <button class="btn pri wide">Log in</button>
+    <button type="button" class="btn wide" data-a="guest">Continue as visitor</button>
+  </form>
+</section>
+
+<main id="app" hidden>
+  <section class="card head" id="head"></section>
+  <div id="view"></div>
+</main>
+
+<div id="toast" popover="manual"></div>
+<input type="file" id="pick" accept="image/*" hidden>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
